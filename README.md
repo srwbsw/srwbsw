@@ -1,16 +1,25 @@
-## Hi there 👋
+[![Tokscale Stats](https://tokscale.ai/api/embed/srwbsw/svg?compact=1)](https://tokscale.ai/u/srwbsw)
 
-<!--
-**srwbsw/srwbsw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+building things that probably shouldn’t work (but do)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+co-founder • builder • ships fast  
+mostly in ai, sometimes in chaos
+
+---
+
+currently:
+- turning vet workflows into software
+- making ai actually useful (not just demos)
+- breaking + fixing systems until they scale
+
+---
+
+interests:
+ai • infra • weird ideas that might make money
+
+---
+
+philosophy:
+ship > talk
